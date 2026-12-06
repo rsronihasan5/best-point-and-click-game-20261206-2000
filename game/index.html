@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Clockmaker's Last Key — a point and click game</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<style>
+  html, body { margin: 0; padding: 0; background: #14101c; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; font-family: Georgia, 'Times New Roman', serif; }
+  #wrap { position: relative; width: 1280px; height: 720px; max-width: 100vw; max-height: 100vh; }
+  canvas { display: block; width: 100%; height: 100%; background: #1c1626; cursor: none; }
+  #cursorLabel {
+    position: absolute; pointer-events: none; display: none;
+    background: rgba(20, 14, 30, 0.92); color: #f3d98b;
+    border: 1px solid #b08d3e; border-radius: 4px;
+    padding: 3px 8px; font: 13px Georgia, serif; white-space: nowrap; z-index: 5;
+  }
+  #fallback { color: #f3d98b; padding: 40px; font-size: 18px; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="cursorLabel"></div>
+  <noscript><div id="fallback">The Clockmaker's Last Key needs JavaScript to play.</div></noscript>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
